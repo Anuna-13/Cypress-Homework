@@ -1,0 +1,23 @@
+{
+  "name": "qa-homework-test",
+  "version": "1.0.0",
+  "description": "Repository for QA",
+  "homepage": "https://github.com/Anuna-13/QA-Homework-test#readme",
+  "bugs": {
+    "url": "https://github.com/Anuna-13/QA-Homework-test/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anuna-13/QA-Homework-test.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "homework7.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}
